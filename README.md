@@ -164,6 +164,27 @@ TOOLS USED :
 
 •	GitHub
 
+PROJECT FILES : 
+
+D2C Skincare E-commerce Analytics 
+DATA : 
+
+Customers.csv
+
+Orders.csv
+
+Order_Items.csv
+
+Products.csv
+
+Returns.csv
+
+Reviews.csv
+
+SQL FILE : D2C Skincare E-commerce analytics.sql
+
+ER Diagram : ER Diagram.png
+
 CONCLUSION :
 
 This SQL project demonstrates how relational databases and SQL queries can be used to analyze e-commerce business data. The analysis provides insights into revenue generation, customer spending, product performance, customer feedback and product returns, helping the business make better data-driven decisions.
